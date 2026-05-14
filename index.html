@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexAI | Elevate Your Business</title>
+    <!-- Preconnect to Google Fonts for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Immersive Background Noise -->
+    <div class="bg-noise"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Ambient Glow that follows mouse -->
+    <div class="ambient-glow"></div>
+
+
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">NexAI</div>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <button class="nav-cta">Start Project</button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <div class="badge">Next Generation AI Agency</div>
+          <h1 class="hero-title">
+            Transform Your <br/>
+            <span class="text-gradient">Business with AI</span>
+          </h1>
+          <p class="hero-subtitle">
+            We build state-of-the-art AI websites, intelligent autonomous agents, and engaging chatbots that drive results.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary">Get Started</button>
+            <button class="btn btn-secondary">Learn More</button>
+          </div>
+        </div>
+        
+        <!-- Flexible Spline 3D Container -->
+        <div class="hero-visual" id="spline-container">
+          <canvas id="canvas3d" style="width: 100%; height: 100%; border-radius: 32px;"></canvas>
+        </div>
+      </section>
+
+      <!-- Tech Stack / Partners Marquee -->
+      <section class="marquee-section">
+        <div class="marquee-container">
+          <div class="marquee-content">
+            <span>Powered by OpenAI</span>
+            <span class="dot">•</span>
+            <span>Anthropic</span>
+            <span class="dot">•</span>
+            <span>Vercel</span>
+            <span class="dot">•</span>
+            <span>React</span>
+            <span class="dot">•</span>
+            <span>Three.js</span>
+            <span class="dot">•</span>
+            <span>Spline 3D</span>
+            <span class="dot">•</span>
+            <span>Powered by OpenAI</span>
+            <span class="dot">•</span>
+            <span>Anthropic</span>
+            <span class="dot">•</span>
+            <span>Vercel</span>
+            <span class="dot">•</span>
+            <span>React</span>
+            <span class="dot">•</span>
+            <span>Three.js</span>
+            <span class="dot">•</span>
+            <span>Spline 3D</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services" id="services">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>Cutting-edge AI solutions tailored for your scale.</p>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div class="icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+            </div>
+            <h3>AI Websites</h3>
+            <p>Smart, responsive, and blazing fast web experiences powered by generative AI design and logic.</p>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div class="icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <h3>AI Agents</h3>
+            <p>Autonomous AI agents that automate tasks, analyze data, and perform complex workflows 24/7.</p>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div class="icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>AI Chatbots <span style="font-size: 0.5em; vertical-align: middle;" class="badge">Try Now</span></h3>
+            <p>Engaging conversational interfaces designed to boost customer support and drive sales. Click to launch.</p>
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- Process Section -->
+      <section class="process" id="process">
+        <div class="section-header">
+          <h2>Our Process</h2>
+          <p>How we bring your AI vision to life.</p>
+        </div>
+        
+        <div class="process-steps">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Discovery</h3>
+            <p>We analyze your business needs and identify high-impact AI integration points.</p>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Prototyping</h3>
+            <p>Rapid development of interactive 3D and AI models for your review.</p>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Deployment</h3>
+            <p>Seamlessly integrating the solution into your existing infrastructure.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials (Infinite Scroll Columns) -->
+      <section class="testimonials" id="testimonials">
+        <div class="section-header" style="max-width: 540px; margin: 0 auto 3rem auto;">
+          <div style="display: inline-block; border: 1px solid rgba(255,255,255,0.1); padding: 4px 16px; border-radius: 8px; margin-bottom: 1rem; font-size: 0.85rem; color: var(--text-muted);">Testimonials</div>
+          <h2 style="font-size: 2.5rem; letter-spacing: -0.02em;">What our users say</h2>
+          <p>See what our customers have to say about us.</p>
+        </div>
+        
+        <div class="testimonials-container">
+          <!-- Column 1 -->
+          <div class="test-col" style="--duration: 15s;">
+            <div class="test-track">
+              <!-- Set 1 -->
+              <div class="test-card">
+                <p>"This ERP revolutionized our operations, streamlining finance and inventory. The cloud-based platform keeps us productive, even remotely."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="Briana Patton" class="client-avatar-img" />
+                  <div>
+                    <h4>Briana Patton</h4>
+                    <p>Operations Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Implementing this ERP was smooth and quick. The customizable, user-friendly interface made team training effortless."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Bilal Ahmed" class="client-avatar-img" />
+                  <div>
+                    <h4>Bilal Ahmed</h4>
+                    <p>IT Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"The support team is exceptional, guiding us through setup and providing ongoing assistance, ensuring our satisfaction."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="Saman Malik" class="client-avatar-img" />
+                  <div>
+                    <h4>Saman Malik</h4>
+                    <p>Customer Support Lead</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Set 2 -->
+              <div class="test-card">
+                <p>"This ERP revolutionized our operations, streamlining finance and inventory. The cloud-based platform keeps us productive, even remotely."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="Briana Patton" class="client-avatar-img" />
+                  <div>
+                    <h4>Briana Patton</h4>
+                    <p>Operations Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Implementing this ERP was smooth and quick. The customizable, user-friendly interface made team training effortless."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Bilal Ahmed" class="client-avatar-img" />
+                  <div>
+                    <h4>Bilal Ahmed</h4>
+                    <p>IT Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"The support team is exceptional, guiding us through setup and providing ongoing assistance, ensuring our satisfaction."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="Saman Malik" class="client-avatar-img" />
+                  <div>
+                    <h4>Saman Malik</h4>
+                    <p>Customer Support Lead</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="test-col hidden-mobile" style="--duration: 19s;">
+            <div class="test-track">
+              <!-- Set 1 -->
+              <div class="test-card">
+                <p>"This ERP's seamless integration enhanced our business operations and efficiency. Highly recommend for its intuitive interface."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="Omar Raza" class="client-avatar-img" />
+                  <div>
+                    <h4>Omar Raza</h4>
+                    <p>CEO</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Its robust features and quick support have transformed our workflow, making us significantly more efficient."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="Zainab Hussain" class="client-avatar-img" />
+                  <div>
+                    <h4>Zainab Hussain</h4>
+                    <p>Project Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"The smooth implementation exceeded expectations. It streamlined processes, improving overall business performance."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/6.jpg" alt="Aliza Khan" class="client-avatar-img" />
+                  <div>
+                    <h4>Aliza Khan</h4>
+                    <p>Business Analyst</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Set 2 -->
+              <div class="test-card">
+                <p>"This ERP's seamless integration enhanced our business operations and efficiency. Highly recommend for its intuitive interface."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="Omar Raza" class="client-avatar-img" />
+                  <div>
+                    <h4>Omar Raza</h4>
+                    <p>CEO</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Its robust features and quick support have transformed our workflow, making us significantly more efficient."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="Zainab Hussain" class="client-avatar-img" />
+                  <div>
+                    <h4>Zainab Hussain</h4>
+                    <p>Project Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"The smooth implementation exceeded expectations. It streamlined processes, improving overall business performance."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/6.jpg" alt="Aliza Khan" class="client-avatar-img" />
+                  <div>
+                    <h4>Aliza Khan</h4>
+                    <p>Business Analyst</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="test-col hidden-tablet" style="--duration: 17s;">
+            <div class="test-track">
+              <!-- Set 1 -->
+              <div class="test-card">
+                <p>"Our business functions improved with a user-friendly design and positive customer feedback."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="Farhan Siddiqui" class="client-avatar-img" />
+                  <div>
+                    <h4>Farhan Siddiqui</h4>
+                    <p>Marketing Director</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"They delivered a solution that exceeded expectations, understanding our needs and enhancing our operations."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Sana Sheikh" class="client-avatar-img" />
+                  <div>
+                    <h4>Sana Sheikh</h4>
+                    <p>Sales Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Using this ERP, our online presence and conversions significantly improved, boosting business performance."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/9.jpg" alt="Hassan Ali" class="client-avatar-img" />
+                  <div>
+                    <h4>Hassan Ali</h4>
+                    <p>E-commerce Manager</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Set 2 -->
+              <div class="test-card">
+                <p>"Our business functions improved with a user-friendly design and positive customer feedback."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="Farhan Siddiqui" class="client-avatar-img" />
+                  <div>
+                    <h4>Farhan Siddiqui</h4>
+                    <p>Marketing Director</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"They delivered a solution that exceeded expectations, understanding our needs and enhancing our operations."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Sana Sheikh" class="client-avatar-img" />
+                  <div>
+                    <h4>Sana Sheikh</h4>
+                    <p>Sales Manager</p>
+                  </div>
+                </div>
+              </div>
+              <div class="test-card">
+                <p>"Using this ERP, our online presence and conversions significantly improved, boosting business performance."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/men/9.jpg" alt="Hassan Ali" class="client-avatar-img" />
+                  <div>
+                    <h4>Hassan Ali</h4>
+                    <p>E-commerce Manager</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta" id="contact">
+        <div class="cta-box">
+          <h2>Ready to Scale?</h2>
+          <p>Let's discuss how we can integrate AI into your business.</p>
+          <button class="btn btn-primary cta-btn">Contact Us</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-logo">NexAI.</div>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+    
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
